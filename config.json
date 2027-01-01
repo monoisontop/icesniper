@@ -1,0 +1,43 @@
+{
+  "claim_attempts": 8,
+  "claim_on_free": true,
+  "claim_retry_ms": 200,
+  "combo": {
+    "charset": "abcdefghijklmnopqrstuvwxyz0123456789_",
+    "enabled": false,
+    "len_max": 4,
+    "len_min": 3,
+    "limit": 0,
+    "offset": 0,
+    "prefix": "",
+    "suffix": ""
+  },
+  "extra_headers": [],
+  "names": [
+    "Fortnite",
+    "Juilio"
+  ],
+  "ntp": true,
+  "ntp_host": "pool.ntp.org",
+  "platforms": [
+    "discord",
+    "mojang",
+    "tiktok",
+    "github",
+    "telegram",
+    "steam",
+    "kick",
+    "soundcloud",
+    "gitlab",
+    "twitch",
+    "roblox",
+    "reddit",
+    "instagram",
+    "snapchat"
+  ],
+  "probe_timeout_ms": 4000,
+  "scheduled_unix_ns": 0,
+  "token": "",
+  "watch_interval_ms": 60000,
+  "webhook_url": ""
+}
